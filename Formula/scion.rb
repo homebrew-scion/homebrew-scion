@@ -1,31 +1,31 @@
-# Generated from the SHA256SUMS of release v0.4.0-preview.5 by
+# Generated from the SHA256SUMS of release v0.4.0-preview.6 by
 # scripts/release/update-homebrew-formula.sh in https://github.com/GoogleCloudPlatform/scion.
 # Do not edit by hand: the next release overwrites this file.
 class Scion < Formula
   desc "Orchestrate concurrent LLM code agents in containers"
   homepage "https://github.com/GoogleCloudPlatform/scion"
-  version "0.4.0-preview.5"
+  version "0.4.0-preview.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.5/scion-darwin-arm64.tar.gz"
-      sha256 "08e6d1fea2dac0451d8684dbda19e988dc6fb03436834d984b9fdbbce6f44ba0"
+      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.6/scion-darwin-arm64.tar.gz"
+      sha256 "26efa50670a01bc72fdad415dfe4ecf73ef0d96355c23b6ffb9291e7e4a5b0af"
     end
     on_intel do
-      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.5/scion-darwin-amd64.tar.gz"
-      sha256 "cb8e56c88f26ff8d4dc009d833f452c4d975de4d38211f3a2c57eae845703c1c"
+      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.6/scion-darwin-amd64.tar.gz"
+      sha256 "330c282a6203d3e785f649b43c099a75aabe0b7d7aa398f8c980476af3fb2c97"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.5/scion-linux-arm64.tar.gz"
-      sha256 "a1fb31b2fed7af139dcf7d55a34a24fb7096c9026f6e7f8b0972addde94cd81b"
+      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.6/scion-linux-arm64.tar.gz"
+      sha256 "edfdc848d65d06817edb129c14ccc20b2dc5d1216250d71775fa4ad319a31481"
     end
     on_intel do
-      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.5/scion-linux-amd64.tar.gz"
-      sha256 "156b3fe2c4c60f7d8d9e0489c80e6ada441029d31e6566157611f7c04e0984a6"
+      url "https://github.com/GoogleCloudPlatform/scion/releases/download/v0.4.0-preview.6/scion-linux-amd64.tar.gz"
+      sha256 "cc3d5029307dfb82f217645020d3a1cd8767d71f09c3838f6e9dcf452885d502"
     end
   end
 
@@ -45,7 +45,7 @@ class Scion < Formula
 
       Container images for this release are published with the release tag,
       for example:
-        ghcr.io/homebrew-scion/scion-claude:v0.4.0-preview.5
+        ghcr.io/homebrew-scion/scion-claude:v0.4.0-preview.6
       This version of Scion pulls the images tagged with its own version.
     EOS
     if OS.linux?
@@ -56,7 +56,7 @@ class Scion < Formula
         6.0.33, and its own glibc as well when glibc is older than 2.39.
         Scion is a static binary and does not use them.
         On such hosts you can install the release tarball instead:
-          https://github.com/GoogleCloudPlatform/scion/releases/tag/v0.4.0-preview.5
+          https://github.com/GoogleCloudPlatform/scion/releases/tag/v0.4.0-preview.6
       EOS
     end
     text
